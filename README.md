@@ -51,10 +51,10 @@ An accout is need to use the LinkedIn API. The Client ID and Secret are needed t
 
 #### get Oauth2 Token
 1. Create a develop account for Linkedin: https://www.linkedin.com/developer/apps
-1. Enter your login information (username and password), client id and secrete in `config.py` on lines 17-20
+1. Set your login information, client ID and secret as environment variables: `LINKEDIN_USER_NAME`, `LINKEDIN_PSWRD`, `CLIENT_ID_LI`, `CLIENT_SEC_LI`
 1. Run: ` python3 get_linkedin_token.py`
 1. Your token will be displated on stdout and will be valid for 60 days.
-1. Copy and paste this token into `config.py` on line 20.
+1. Set it as the `LINKEDIN_TOKEN` environment variable.
 
 ![alt_text](https://raw.githubusercontent.com/nikrom17/intelligent_web_crawler/master/pics/LI.png)
 
@@ -76,7 +76,7 @@ Clearbit has a family of APIs that can be used to get information about any comp
 
 The also offer additional packages. One of their biggest advantages is their integration with SalesForce.
 
-To use the API, copy your Clearbit key to the file `app_clearbit.py`
+To use the API, set your Clearbit key as the `KEY_CLEARBIT` environment variable
 
 ![alt text](https://bytebucket.org/nikrom17/intelligent-web-crawler/raw/64546c4acfc2d7207ebe922f6a434c8fb76be69b/pics/CB.png?token=3aa383f6eb698c4f5baf98e6ad221518845deea5)
 
