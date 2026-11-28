@@ -5,7 +5,7 @@ import clearbit
 from config import KEY_CLEARBIT
 
 if __name__ == "__main__":
-    clearbit.key = 'sk_8abade9a563c4a0f41ae1362f0dc1f12'
+    clearbit.key = KEY_CLEARBIT
 
     company = clearbit.Company.find(domain='thecheeseschool.com', stream=True)
 

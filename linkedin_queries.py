@@ -1,3 +1,4 @@
+from config import LINKEDIN_TOKEN
 import re
 import json
 
@@ -11,7 +12,7 @@ def linkedin_api(query, start, chunk):
     """
 
     application = linkedin.LinkedInApplication(
-        token='AQXds9U0PuMOTTrEIAn_UU0HGJ6Oy54zIRwqBD8l6zAEHRDGO7gBxzJy7dS7PioiNcP_OnfTgKhDaI6phEodupviTrSDW9zD06ZhtWmz4KnyVdg2qaaBZFShMyrltEK80gyOls1zYr7PuheqK6vjAu7SZ119cIAR4OI_MWAjWODObZ0hBtS8wEGc4oRogkyEmY2ufFncjos9O8_LYjcOSjSN_oAn8A4DzsUhi9ZApxGTPtmgDWXfIy3wQj40BOub4ecwnz45sUqvTR9Qlpq43jMNbgxapJ-ADnEH4uZlQLijBSorurwNBMapn6-2-jhRkR_K2dWPdIiPWg-hAQug9YlBjpUF9w')
+        token=LINKEDIN_TOKEN)
 
     # Query fields: https://developer.linkedin.com/docs/fields/company-profile
     companies = []
